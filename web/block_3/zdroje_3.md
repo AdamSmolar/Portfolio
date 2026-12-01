@@ -1,8 +1,9 @@
 # Zdroje
 
 https://engeto.cz/category/python/
-
+o? arrr
 [skripta-základy-program-python](/skripta-základy-program-python.pdf)
+
 ---
 
 ---

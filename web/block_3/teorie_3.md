@@ -9,7 +9,7 @@ PAIN_1 = python
  ---
 ## Slovník pojmů
 
-## Install Python
+### Install Python
 
 ---
 
@@ -38,7 +38,7 @@ Správce balíčků pro Python, který slouží k instalaci a správě externíc
 
 ---
 
-## Loops and Sequences
+### Loops and Sequences
 
 ---
 
@@ -102,7 +102,7 @@ Příkazy pro řízení běhu cyklu. `break` okamžitě ukončí celý cyklus, z
 
 ---
 
-## Dictionaries and Sets
+### Dictionaries and Sets
 
 ---
 
@@ -116,12 +116,12 @@ Základní stavební prvek slovníku, kde unikátní identifikátor (klíč) odk
 
 ---
 
-**`.get()` (Metoda slovníku)**
+**.get() (Metoda slovníku)**
 Bezpečný způsob získání hodnoty ze slovníku podle klíče. Pokud klíč neexistuje, nevyvolá chybu, ale vrátí `None` (nebo zadanou výchozí hodnotu).
 
 ---
 
-**`.keys()` / `.values()` / `.items()**`
+**.keys() / .values() / .items()**
 Metody slovníku pro přístup k jeho obsahu: `.keys()` vrací pohled na všechny klíče, `.values()` na všechny hodnoty a `.items()` na dvojice `(klíč, hodnota)`.
 
 ---
@@ -151,7 +151,7 @@ Sada vestavěných modulů, které jsou součástí každé instalace Pythonu (n
 
 ---
 
-## Error Handling
+### Error Handling
 
 ---
 
@@ -192,6 +192,8 @@ Chybové hlášení v konzoli, které ukazuje přesnou cestu volání funkcí, �
 
 **Debugging (Ladění)**
 Proces hledání, analýzy a odstraňování chyb (bugů) v programu, například pomocí výpisů (`print()`), debuggeru v IDE nebo krokování kódu.
+
+---
 
 ## [Praktická část](/prakt_3.md)
 ## [Zdroje](/zdroje_3.md)
