@@ -34,8 +34,8 @@ Těžší = jen výtažek potřebný inf.
  - [Článek vysvětlující geometrii trupu lodi pomocí sekcí](https://powerandmotoryacht.com/boat-design/the-basics-of-boat-hull-design-explained/)
  - [Výtažek - výpočet mezery mezi trupy u katamaránu](https://www.yachtsite.com/reference/catamaran_hull_design_formulas/)
  - [The goat na vodotěsnění](https://www.youtube.com/watch?v=ybv1qv0HQHk)
-Pdf:	
 
+Pdf:
 [návod na katamarán](https://www.a-cat.org/sites/default/files/Measurers%20Guidelines%2001-06-2019.pdf)
 
 ---
